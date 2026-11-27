@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gpt-4680512a12c8639d880ac9f46734af6a",
+  "version": "0.7.12",
+  "description": "영상 자막을 바탕으로 원본 영상을 다시 보지 않아도 이해할 수 있을 정도로 상세하게 분석하고, 핵심 내용과 설명 구간을 클릭 가능한 YouTube 타임스탬프와 함께 정리하는 GPT",
+  "author": {
+    "name": "심수은"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "defaultPrompt": [
+          "이 영상에서 중요한 구간을 타임스탬프로 정리해줘",
+          "영상 내용을 주제별 타임스탬프로 나눠줘",
+          "하이라이트 장면과 시간을 찾아줘"
+        ],
+        "developerName": "심수은",
+        "displayName": "영상 타임스탬프 분석기",
+        "longDescription": "영상 자막을 바탕으로 원본 영상을 다시 보지 않아도 이해할 수 있을 정도로 상세하게 분석하고, 핵심 내용과 설명 구간을 클릭 가능한 YouTube 타임스탬프와 함께 정리하는 GPT",
+        "shortDescription": "영상 자막을 바탕으로 원본 영상을 다시 보지 않아도 이해할 수 있을 정도로 상세하게 분석하고, 핵심 내용과 설명 구간을 클릭 가능한 YouTube 타임스탬프와 함께 정리하는 GPT"
+      }
+    }
+  }
+}

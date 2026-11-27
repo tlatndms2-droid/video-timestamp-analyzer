@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "name": "00_Core_analysis.md",
+      "path": "references/00_Core_analysis.md"
+    },
+    {
+      "name": "00_Markdown_common.md",
+      "path": "references/00_Markdown_common.md"
+    },
+    {
+      "name": "01_Long_output.md",
+      "path": "references/01_Long_output.md"
+    },
+    {
+      "name": "02_핵심_요약형.md",
+      "path": "references/02_핵심_요약형.md"
+    },
+    {
+      "name": "03_강의_학습형.md",
+      "path": "references/03_강의_학습형.md"
+    },
+    {
+      "name": "04_튜토리얼_작업형.md",
+      "path": "references/04_튜토리얼_작업형.md"
+    },
+    {
+      "name": "05_인사이트_추출형.md",
+      "path": "references/05_인사이트_추출형.md"
+    },
+    {
+      "name": "06_인터뷰_분석형.md",
+      "path": "references/06_인터뷰_분석형.md"
+    },
+    {
+      "name": "07_레퍼런스_노트형.md",
+      "path": "references/07_레퍼런스_노트형.md"
+    },
+    {
+      "name": "상세 해설형.md",
+      "path": "references/상세 해설형.md"
+    },
+    {
+      "name": "상세해설형 예시.md",
+      "path": "references/상세해설형 예시.md"
+    },
+    {
+      "name": "08_화자_강의_재구성형.md",
+      "path": "references/08_화자_강의_재구성형.md"
+    },
+    {
+      "name": "08_화자_강의_재구성형_전체예시.md",
+      "path": "references/08_화자_강의_재구성형_전체예시.md"
+    },
+    {
+      "name": "09_배울_점_및_실천_방법.md",
+      "path": "references/09_배울_점_및_실천_방법.md"
+    }
+  ]
+}

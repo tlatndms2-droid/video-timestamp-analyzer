@@ -1,0 +1,5 @@
+interface:
+  default_prompt: 이 영상에서 중요한 구간을 타임스탬프로 정리해줘
+  display_name: 영상 타임스탬프 분석기
+  short_description: 영상 자막을 바탕으로 원본 영상을 다시 보지 않아도 이해할 수 있을 정도로 상세하게 분석하고, 핵심 내용과 설명
+    구
