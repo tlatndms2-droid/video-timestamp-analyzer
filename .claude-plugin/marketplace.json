@@ -1,0 +1,13 @@
+{
+  "name": "video-timestamp-analyzer",
+  "owner": { "name": "tlatndms2-droid" },
+  "metadata": { "description": "영상 타임스탬프 분석기 — Claude Code 플러그인" },
+  "plugins": [
+    {
+      "name": "video-timestamp-analyzer",
+      "source": "./claude",
+      "description": "유튜브 자막 기반 빠른 요약과 9가지 양식의 타임스탬프 분석",
+      "version": "0.1.0"
+    }
+  ]
+}
