@@ -1,6 +1,6 @@
 {
   "name": "video-timestamp-analyzer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "유튜브 자막을 가져와 한국어로 정리하는 빠른 요약(youtube-summary)과, 9가지 양식으로 상세 분석하고 클릭 가능한 타임스탬프 링크를 다는 영상 타임스탬프 분석기(video-timestamp-analyzer)",
   "author": { "name": "tlatndms2-droid" },
   "homepage": "https://github.com/tlatndms2-droid/video-timestamp-analyzer",

@@ -7,7 +7,7 @@
       "name": "video-timestamp-analyzer",
       "source": "./claude",
       "description": "유튜브 자막 기반 빠른 요약과 9가지 양식의 타임스탬프 분석",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

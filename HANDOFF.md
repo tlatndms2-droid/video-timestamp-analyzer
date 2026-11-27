@@ -20,7 +20,7 @@
 - 분석 양식별 자료 및 공통 작성 규칙: `skills/instructions/references/`
 - 참고 자료 인덱스: `skills/instructions/lookup/knowledge-index.json`
 
-### Claude Code 버전 (`0.1.0`)
+### Claude Code 버전 (`0.1.1`)
 
 - 설치용 목록: `.claude-plugin/marketplace.json` (source `./claude`)
 - 플러그인 메타데이터: `claude/.claude-plugin/plugin.json`
